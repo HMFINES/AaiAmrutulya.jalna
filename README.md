@@ -1,2 +1,0 @@
-# AaiAmrutulya.jalna
-Demo Web 
